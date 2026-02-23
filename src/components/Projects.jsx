@@ -67,7 +67,7 @@ function Projects() {
                     className="project-link"
                   >
                     <GitHubIcon />
-                    {project.githubBe ? "Front End →" : "View on GitHub →"}
+                    {project.githubBe ? "Front End →" : "Next.js App →"}
                   </a>
                 )}
                 {project.githubBe && (
