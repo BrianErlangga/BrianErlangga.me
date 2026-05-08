@@ -5,13 +5,22 @@ const experiences = [
   {
     title: "Front End Developer Co-op",
     company: "Purolator",
-    location: "Waterloo, ON",
+    location: "Mississauga, ON",
     date: "Sep 2025 – Dec 2025",
     bullets: [
-      "Reduced bot activity and stabilized API call thresholds by integrating the AWS reCAPTCHA SDK and collaborating with DevOps to resolve domain-specific 403 error conflicts",
-      "Delivered the first end-to-end site revamps in over two years for the Marketing Communications team by implementing comprehensive UI designs and engineering a dynamic FAQ component with JavaScript",
+      <>
+        Reduced bot-driven API requests by <strong>~80%</strong> by integrating
+        the <strong>AWS reCAPTCHA SDK</strong> and resolving domain-specific 403
+        conflicts with DevOps
+      </>,
+      <>
+        Engineered the first end-to-end site revamps in <strong>2+ years</strong>{" "}
+        for the Marketing team, driving <strong>~45% traffic growth</strong>{" "}
+        through a modern <strong>Drupal CMS</strong> overhaul with{" "}
+        <strong>Bootstrap 4</strong>
+      </>,
     ],
-    tech: ["JavaScript", "AWS", "reCAPTCHA", "UI/UX"],
+    tech: ["Drupal", "Bootstrap 4", "JavaScript", "AWS reCAPTCHA"],
   },
   {
     title: "Associate Front-End Developer",
@@ -19,10 +28,16 @@ const experiences = [
     location: "Toronto, ON",
     date: "Jan 2025 – Apr 2025",
     bullets: [
-      "Evaluated the viability of Google Lit Web Components within a React codebase by conducting a technical Proof of Concept using lit-labs/react",
-      "Increased performance awareness for 100+ developers by delivering a technical presentation on Google Lighthouse and building an Excel dashboard to monitor performance regressions",
+      <>
+        Delivered a live <strong>Google Lighthouse</strong> performance
+        presentation to <strong>100+ developers</strong>
+      </>,
+      <>
+        Shipped a regression monitoring dashboard tracking <strong>FCP</strong>,{" "}
+        <strong>LCP</strong>, and <strong>TTI</strong> across production builds
+      </>,
     ],
-    tech: ["React", "Google Lit", "Lighthouse", "Excel"],
+    tech: ["React", "Google Lighthouse", "Performance Monitoring"],
   },
   {
     title: "Software Developer",
@@ -30,9 +45,18 @@ const experiences = [
     location: "Toronto, ON",
     date: "Jan 2023 – Apr 2023",
     bullets: [
-      "Integrated over 50 AI content creation tools via REST APIs for a responsive TechLabs platform and maintained stability across three web projects during fast-paced sprints",
+      <>
+        Engineered the customer-facing <strong>TechLabs</strong> platform using{" "}
+        <strong>React</strong> and <strong>REST APIs</strong> to integrate{" "}
+        <strong>50+</strong> AI-powered content creation tools
+      </>,
+      <>
+        Maintained and debugged <strong>3</strong> internal{" "}
+        <strong>TypeScript/React</strong> platforms, resolving cross-functional
+        tickets through agile sprint cycles
+      </>,
     ],
-    tech: ["React", "TypeScript", "MaterialUI", "REST APIs"],
+    tech: ["React", "TypeScript", "REST APIs", "GitLab CI"],
   },
   {
     title: "React Native Software Developer",
@@ -40,8 +64,16 @@ const experiences = [
     location: "Toronto, ON",
     date: "Sep 2021 – Aug 2022",
     bullets: [
-      "Developed an assets holding list for forex and crypto services using React Native, TypeScript, and Apollo GraphQL currently used by global customers",
-      "Optimized front-end data propagation by building custom Apollo GraphQL queries and ensured high reliability through JEST test coverage across three trading platforms",
+      <>
+        Engineered a <strong>React Native/TypeScript</strong> mobile portfolio
+        viewer with real-time forex and crypto streaming via{" "}
+        <strong>Apollo GraphQL</strong> for <strong>47,000+</strong> traders
+      </>,
+      <>
+        Debugged and resolved <strong>Jira</strong> tickets across{" "}
+        <strong>3 React Native</strong> trading platforms while maintaining{" "}
+        <strong>85% Jest</strong> test coverage
+      </>,
     ],
     tech: ["React Native", "TypeScript", "Apollo GraphQL", "Jest"],
   },
@@ -51,9 +83,17 @@ const experiences = [
     location: "Waterloo, ON",
     date: "Jan 2021 – Apr 2021",
     bullets: [
-      "Engineered a search query for the OpenText CSS library and implemented a dynamic folder widget using Angular and Sass, both adopted for internal use",
+      <>
+        Engineered a <strong>Fuse.js</strong> fuzzy search feature for the{" "}
+        <strong>OpenText CSS</strong> component library
+      </>,
+      <>
+        Built a dynamic folder navigation widget in{" "}
+        <strong>Angular/Sass</strong> adopted internally across{" "}
+        <strong>14,000+</strong> employees
+      </>,
     ],
-    tech: ["React", "Angular", "Sass", "JavaScript"],
+    tech: ["Angular", "Sass", "Fuse.js", "JavaScript"],
   },
 ];
 

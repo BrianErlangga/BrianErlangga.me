@@ -5,18 +5,43 @@ const projects = [
   {
     title: "Reciplan – AI-Driven Recipe Extraction",
     description:
-      "A multi-layered Android application utilizing a Pipe-and-Filter processing pipeline to transform TikTok video URLs into structured recipe data. Features a 6-stage extraction pipeline integrating OpenAI Whisper, GPT-4, and PaddleOCR with an offline-first architecture delivering search results in under 500ms.",
-    tech: ["Kotlin", "OpenAI Whisper", "GPT-4", "PaddleOCR", "Room DB"],
+      <>
+        An AI-native <strong>Android</strong> recipe extraction platform built
+        end-to-end with <strong>Kotlin</strong>, <strong>Flask</strong>, and{" "}
+        <strong>Firebase</strong>. Includes a <strong>6-stage</strong> pipeline
+        integrating <strong>OpenAI Whisper</strong>, <strong>GPT-4</strong>, and{" "}
+        <strong>PaddleOCR</strong> via <strong>Flask/Celery/Redis</strong>,
+        containerized with <strong>Docker</strong>, and an offline-first{" "}
+        <strong>MVVM</strong> architecture delivering search results in under{" "}
+        <strong>500ms</strong>.
+      </>,
+    tech: ["Kotlin", "Flask", "Firebase", "Celery", "Redis", "Docker"],
     github: "https://github.com/shezann/reciplan",
     githubBe: "https://github.com/shezann/reciplan-backend",
     icon: "🍳",
   },
   {
-    title: "Music Submission Platform",
+    title: "Deco – AR Interior Design Platform",
+    description:
+      <>
+        A <strong>Three.js/React</strong> web app enabling real-time{" "}
+        <strong>GLTF</strong> furniture import with drag, rotate, and scale
+        placement on a 3D floor plane, powered by a{" "}
+        <strong>Hunyuan3D</strong> image-to-3D generation pipeline. Includes{" "}
+        <strong>LiDAR</strong> point-cloud streaming and visualization
+        experiments in <strong>Python</strong>, <strong>Open3D</strong>, and{" "}
+        <strong>ROS2</strong>.
+      </>,
+    tech: ["React", "Three.js", "Python", "Open3D", "ROS2", "GLTF"],
+    icon: "🏠",
+  },
+  {
+    title: "SauceFamilia - Music Submission Platform",
     description:
       "A web platform for music producers to manage accounts and automate music file submissions with integrated payment processing.",
-    tech: ["Next.js", "Google Cloud", "Supabase", "Stripe API"],
-    github: "https://github.com/automated-dev/saucefamilia",
+    tech: ["Next.js", "Supabase", "Stripe API"],
+    github: "https://saucefamilia.vercel.app/",
+    linkType: "external",
     icon: "🎵",
   },
 ];
@@ -24,6 +49,13 @@ const projects = [
 const GitHubIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor">
     <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+  </svg>
+);
+
+const ExternalLinkIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3z" />
+    <path d="M5 5h6v2H7v10h10v-4h2v6H5V5z" />
   </svg>
 );
 
@@ -66,7 +98,11 @@ function Projects() {
                     rel="noopener noreferrer"
                     className="project-link"
                   >
-                    <GitHubIcon />
+                    {project.linkType === "external" ? (
+                      <ExternalLinkIcon />
+                    ) : (
+                      <GitHubIcon />
+                    )}
                     {project.githubBe ? "Front End →" : "Next.js App →"}
                   </a>
                 )}

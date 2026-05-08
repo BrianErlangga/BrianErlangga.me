@@ -26,13 +26,13 @@ function Hero() {
         </h1>
 
         <p className="hero-title">
-          Computer Engineering Student & Software Developer
+          Computer Engineering Graduate & Software Developer
         </p>
 
         <p className="hero-description">
-          Passionate about building elegant web experiences. Currently studying
-          at the University of Waterloo with hands-on experience at companies
-          like Purolator, Sun Life, OANDA, and OpenText.
+          Passionate about building elegant web experiences. Computer Engineering
+          graduate from the University of Waterloo with hands-on experience at
+          Purolator, Sun Life, OANDA, and OpenText.
         </p>
 
         <div className="hero-buttons">

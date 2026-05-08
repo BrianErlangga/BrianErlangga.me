@@ -7,16 +7,11 @@ function Education() {
   const courses = [
     "Software Design & Architectures",
     "Machine Learning",
-    "Computer Networks",
     "Compilers",
+    "Computer Networks",
     "Algorithms & Data Structures",
-    "Systems Programming & Concurrency",
+    "Programming for Performance",
     "Real-time Operating Systems",
-  ];
-
-  const honors = [
-    "President's Scholarship",
-    "Faculty of Engineering Entrance Scholarship",
   ];
 
   return (
@@ -35,18 +30,7 @@ function Education() {
           <div className="education-content">
             <h3>B.A.Sc. in Computer Engineering</h3>
             <p className="education-school">University of Waterloo</p>
-            <p className="education-date">September 2020 – Present</p>
-
-            <div className="education-courses">
-              <h4>Honors</h4>
-              <div className="course-tags">
-                {honors.map((honor, index) => (
-                  <span key={index} className="course-tag honor-tag">
-                    {honor}
-                  </span>
-                ))}
-              </div>
-            </div>
+            <p className="education-date">September 2020 – April 2026</p>
 
             <div className="education-courses">
               <h4>Relevant Coursework</h4>

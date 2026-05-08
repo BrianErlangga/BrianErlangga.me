@@ -94,7 +94,12 @@
   align-items: flex-start;
   gap: 1rem;
   margin-bottom: 1rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+}
+
+.job-header > div:first-child {
+  flex: 1;
+  min-width: 0;
 }
 
 .job-title {

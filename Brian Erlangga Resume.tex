@@ -1,0 +1,186 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=1.2 cm, 
+    bottom=1.2 cm, 
+    left=1.6 cm, 
+    right=1.6 cm, 
+    footskip=1.0 cm
+]{geometry}
+\usepackage[explicit]{titlesec} 
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 79, 144}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Brian Erlangga - Resume},
+    pdfauthor={Brian Erlangga},
+    pdfcreator={LaTeX},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage[default, type1]{sourcesanspro} 
+
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+
+\titleformat{\section}{
+    \needspace{4\baselineskip}
+    \Large\color{primaryColor}
+}{}{}{\textbf{#1}\hspace{0.15cm}\titlerule[0.8pt]\hspace{-0.1cm}}[]
+
+\titlespacing{\section}{-1pt}{0.2 cm}{0.1 cm}
+
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.02 cm,
+        parsep=0.02 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0.4 cm + 10pt
+    ]
+}{\end{itemize}}
+
+\newenvironment{onecolentry}{\begin{adjustwidth}{0.2 cm}{0.2 cm}}{\end{adjustwidth}}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 7.5 cm} 
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\begin{document}
+    \newcommand{\AND}{\unskip \cleaders\copy\ANDbox\hskip\wd\ANDbox \ignorespaces}
+    \newsavebox\ANDbox \sbox\ANDbox{}
+
+    \begin{center}
+        \fontsize{24 pt}{24 pt}\textbf{Brian Erlangga}
+
+        \vspace{0.3 cm}
+        \normalsize
+        \href{mailto:berlangg@uwaterloo.ca}{\faEnvelope\hspace{0.13cm}berlangg@uwaterloo.ca} \kern 0.2 cm | \kern 0.2 cm
+        \faPhone*\hspace{0.13cm}647-819-9989 \kern 0.2 cm | \kern 0.2 cm
+        \href{https://linkedin.com/in/brianerlangga}{\faLinkedinIn\hspace{0.13cm}brianerlangga} \kern 0.2 cm | \kern 0.2 cm
+        \href{https://github.com/BrianErlangga}{\faGithub\hspace{0.13cm}BrianErlangga} \kern 0.2 cm | \kern 0.2 cm
+        \href{https://brian-erlangga.vercel.app/}{\faLink\hspace{0.13cm}brian-erlangga.vercel}
+    \end{center}
+
+
+
+
+    \section{Education}
+    \begin{twocolentry}{Sept 2020 – April 2026}
+        \textbf{University of Waterloo}, B.A.Sc. in Computer Engineering
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \textbf{Relevant Courses:} Software Design \& Architectures, Machine Learning, Compilers, Computer Networks, Algorithms \& Data Structures, Programming for Performance, Real-time Operating Systems
+    \end{onecolentry}
+
+
+
+    \section{Work Experience}
+    \begin{twocolentry}{Mississauga | Sept 2025 – Dec 2025}
+        \textbf{Purolator} | Front End Developer Co-op
+    \end{twocolentry}
+    \begin{highlights}
+        \item \textbf{Reduced bot-driven API requests by {\raise.17ex\hbox{$\scriptstyle\sim$}}80\%} by integrating the \textbf{AWS reCAPTCHA SDK}, resolving domain-specific 403 error conflicts with DevOps to restore stable request throughput.
+        \item Engineered the first end-to-end site revamps in \textbf{2+ years} for the Marketing team, driving a \textbf{{\raise.17ex\hbox{$\scriptstyle\sim$}}45\% increase in page traffic }through a modern \textbf{Drupal CMS} overhaul integrating \textbf{Bootstrap 4} for responsive templating.
+
+    \end{highlights}
+
+    \vspace{0.2 cm}
+
+    \begin{twocolentry}{Toronto | Jan 2025 – April 2025}
+        \textbf{Sun Life} | Associate Front-End Developer
+    \end{twocolentry}
+    \begin{highlights}
+        \item Delivered a live \textbf{Google Lighthouse} performance presentation to \textbf{100+ developers} and shipped a regression monitoring dashboard tracking \textbf{FCP}, \textbf{LCP}, and \textbf{TTI} across all production builds.
+    \end{highlights}
+
+    \vspace{0.2 cm}
+
+    \begin{twocolentry}{Toronto | Jan 2023 – April 2023}
+        \textbf{Viral Nation} | Software Developer
+    \end{twocolentry}
+    \begin{highlights}
+        \item Engineered the customer-facing \textbf{TechLabs} platform using \textbf{React} and \textbf{REST APIs} to integrate \textbf{50+} AI-powered content creation tools, enabling \textbf{thousands of} social media clients to access features like automated idea generation.
+        \item Maintained and debugged \textbf{3} internal \textbf{TypeScript/React} platforms, resolving cross-functional tickets via \textbf{GitLab CI} pipelines and \textbf{Git} workflows in agile sprint cycles.
+    \end{highlights}
+
+    \vspace{0.2 cm}
+
+    \begin{twocolentry}{Toronto | Sept 2021 – Aug 2022}
+        \textbf{OANDA} | React Native Software Developer
+    \end{twocolentry}
+    \begin{highlights}
+        \item Engineered a \textbf{React Native/TypeScript} mobile portfolio viewer with real-time forex and crypto price streaming via \textbf{Apollo GraphQL} mutations, deployed to \textbf{iOS} and \textbf{Android} for \textbf{47,000+} global traders.
+        \item Debugged and resolved \textbf{Jira} tickets across \textbf{3 React Native} trading platforms, writing custom \textbf{Apollo GraphQL} queries and mutations in \textbf{TypeScript} to filter and optimize data fetching, maintaining \textbf{85\% Jest} test coverage via \textbf{Bitbucket Pipelines}.
+    \end{highlights}
+
+    \vspace{0.2 cm}
+
+    \begin{twocolentry}{Waterloo | Jan 2021 – April 2021}
+        \textbf{OpenText} | Software Developer
+    \end{twocolentry}
+    \begin{highlights}
+        \item Engineered a \textbf{Fuse.js} fuzzy search feature for the \textbf{OpenText CSS} component library and built a dynamic folder navigation widget in \textbf{Angular/Sass}, both adopted internally across \textbf{14,000+} employees.
+    \end{highlights}
+    \section{Projects}
+    \begin{twocolentry}{\href{https://github.com/shezann/reciplan}{Front-end} | \href{https://github.com/shezann/reciplan-backend}{Back-end}}
+        \textbf{Reciplan} | AI-Native Recipe Extraction Platform
+    \end{twocolentry}
+    \begin{highlights}
+        \item Architected and solo-built an \textbf{Android} AI recipe extraction app using \textbf{Kotlin}, \textbf{Flask}, and \textbf{Firebase}, demoed to faculty resulting in a \textbf{job offer} and \textbf{87\%} course grade.
+        \item Engineered a \textbf{6-stage} extraction pipeline integrating \textbf{OpenAI Whisper}, \textbf{GPT-4}, and \textbf{PaddleOCR} via \textbf{Flask}/\textbf{Celery}/\textbf{Redis}, containerized with \textbf{Docker}, achieving \textbf{95\% accuracy} across \textbf{50+ test videos}.
+     \item Developed a responsive \textbf{MVVM} UI with \textbf{Kotlin ViewModels} and \textbf{Room DB} offline-first architecture delivering search results in under \textbf{500ms}.
+
+    \end{highlights}
+
+    \vspace{0.2 cm}
+
+        \textbf{Deco} | AR Interior Design Platform
+    \begin{highlights}
+        \item Engineered a \textbf{Three.js/React} web app enabling real-time \textbf{GLTF} furniture import with drag, rotate, and scale placement on a 3D floor plane, powered by a \textbf{Hunyuan3D} image-to-3D generation pipeline converting product photos into placeable models.
+        \item Developed a real-time \textbf{LiDAR} point cloud streaming and visualization pipeline in \textbf{Python}, \textbf{Open3D}, and \textbf{ROS2}, evaluating \textbf{Poisson}, \textbf{Ball-Pivoting}, and \textbf{Gaussian Splatting} reconstruction algorithms to assess 3D room mesh feasibility from 2D scan hardware.
+        
+    \end{highlights}
+
+   \section{Skills}
+\begin{onecolentry}
+    \textbf{Languages:} TypeScript, JavaScript, Python, C++, Java, Kotlin, HTML, CSS \\
+    \textbf{Frameworks \& Libraries:} React, React Native, Next.js, Angular, Apollo GraphQL, Three.js, Jetpack Compose \\
+    \textbf{Tools \& Platforms:} AWS, Firebase, Supabase, MongoDB, Docker, Redis, Git, Jest, CI/CD, ROS2, Open3D, Celery, Stripe API, OpenAI API
+\end{onecolentry}
+\end{document}

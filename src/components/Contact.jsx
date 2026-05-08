@@ -54,18 +54,10 @@ function Contact() {
             </div>
           </div>
 
-          <div className="contact-cta">
-            <a href="mailto:berlangg@uwaterloo.ca" className="btn btn-primary">
-              Say Hello 👋
-            </a>
-          </div>
         </div>
       </div>
 
       <footer className="footer">
-        <p>
-          Built with <span className="footer-heart">♥</span> by Brian Erlangga
-        </p>
         <p style={{ marginTop: "0.5rem" }}>© 2025 All Rights Reserved</p>
       </footer>
     </section>
